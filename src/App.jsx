@@ -1,122 +1,65 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import React from 'react';
+import Hero from './components/Hero';
+import Philosophy from './components/Philosophy';
+import SignatureExperience from './components/SignatureExperience';
+import Recognition from './components/Recognition';
+import TastingMenu from './components/TastingMenu';
+import WineProgram from './components/WineProgram';
+import Testimonials from './components/Testimonials';
+import Gallery from './components/Gallery';
+import PrivateDining from './components/PrivateDining';
+import Reservations from './components/Reservations';
+import './index.css';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className="app">
+      <nav className="navbar container">
+        <div className="logo">Restaurant Pearl Morissette</div>
+        <div className="nav-links">
+          <a href="#philosophy">Philosophy</a>
+          <a href="#menu">Menu</a>
+          <a href="#reservations">Reservations</a>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      </nav>
 
-      <div className="ticks"></div>
+      <main>
+        <Hero />
+        <Philosophy />
+        <SignatureExperience />
+        <Recognition />
+        <TastingMenu />
+        <WineProgram />
+        <Testimonials />
+        <Gallery />
+        <PrivateDining />
+        <Reservations />
+      </main>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+      <footer className="footer bg-dark">
+        <div className="container">
+          <div className="footer-grid">
+            <div className="footer-info">
+              <h3>Restaurant Pearl Morissette</h3>
+              <p>3953 Jordan Rd, Jordan Station, ON L0R 1S0, Canada</p>
+            </div>
+            <div className="footer-links">
+              <a href="#">Instagram</a>
+              <a href="#">Newsletter</a>
+              <a href="#">Contact</a>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p>&copy; 2026 Restaurant Pearl Morissette. An Expression of Ontario.</p>
+          </div>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      </footer>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <button className="button button-gold sticky-reserve">
+        Reserve Experience
+      </button>
+    </div>
+  );
 }
 
-export default App
+export default App;

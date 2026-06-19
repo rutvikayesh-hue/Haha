@@ -1,0 +1,66 @@
+.section {
+  padding: 120px 0;
+  background-color: var(--limestone);
+  border-top: 1px solid rgba(13, 13, 13, 0.05);
+  border-bottom: 1px solid rgba(13, 13, 13, 0.05);
+}
+
+.carousel {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stars {
+  margin-bottom: 32px;
+}
+
+.star {
+  color: var(--antique-gold);
+  font-size: 18px;
+  margin: 0 2px;
+}
+
+.quote {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 3vw, 36px);
+  line-height: 1.4;
+  font-style: italic;
+  margin-bottom: 32px;
+  color: var(--forest-black);
+}
+
+.author {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-style: normal;
+  opacity: 0.6;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 60px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(13, 13, 13, 0.1);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: var(--antique-gold);
+  transform: scale(1.5);
+}

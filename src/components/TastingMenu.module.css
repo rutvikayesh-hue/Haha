@@ -1,0 +1,34 @@
+.section {
+  padding: 160px 0;
+  background-color: var(--limestone);
+  text-align: center;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: clamp(32px, 5vw, 64px);
+  margin-bottom: 48px;
+}
+
+.story {
+  font-size: 20px;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+.story p {
+  margin-bottom: 32px;
+}
+
+.cta {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 28px;
+  margin-top: 48px;
+  margin-bottom: 40px !important;
+  color: var(--earth-clay);
+}

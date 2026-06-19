@@ -1,0 +1,68 @@
+.philosophy {
+  padding: 160px 0;
+  background-color: var(--limestone);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.imageWrapper {
+  position: relative;
+  height: 700px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  padding-right: 40px;
+}
+
+.preTitle {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--earth-clay);
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: clamp(32px, 4vw, 56px);
+  margin-bottom: 32px;
+  color: var(--forest-black);
+}
+
+.text {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .imageWrapper {
+    height: 400px;
+    order: 2;
+  }
+  
+  .content {
+    padding-right: 0;
+    order: 1;
+  }
+}

@@ -1,0 +1,32 @@
+.section {
+  padding: 160px 0;
+  background-color: var(--forest-black);
+  color: var(--limestone);
+  text-align: center;
+}
+
+.content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: clamp(32px, 5vw, 56px);
+  color: var(--antique-gold);
+  margin-bottom: 32px;
+}
+
+.text {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 48px;
+  opacity: 0.9;
+}
+
+.info {
+  margin-top: 60px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 20px;
+  opacity: 0.6;
+}

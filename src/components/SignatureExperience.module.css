@@ -1,0 +1,98 @@
+.section {
+  background-color: var(--forest-black);
+  color: var(--limestone);
+}
+
+.header {
+  padding: 80px 40px 40px;
+  text-align: center;
+}
+
+.tagline {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--antique-gold);
+}
+
+.grid {
+  display: flex;
+  height: 80vh;
+  min-height: 600px;
+}
+
+.card {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  transition: flex 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card:hover {
+  flex: 1.5;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.8s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.imageWrapper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(13, 13, 13, 0.8), transparent);
+}
+
+.cardContent {
+  position: absolute;
+  bottom: 60px;
+  left: 40px;
+  right: 40px;
+  z-index: 2;
+}
+
+.cardTitle {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.cardDescription {
+  font-size: 16px;
+  opacity: 0.8;
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .card {
+    height: 400px;
+    flex: none;
+  }
+  
+  .card:hover {
+    flex: none;
+  }
+}
